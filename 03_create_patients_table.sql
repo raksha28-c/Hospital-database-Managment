@@ -5,6 +5,8 @@ CREATE TABLE Patients (
     dob DATE,
     gender CHAR(1),
     contact_info VARCHAR(100),
+    income_group_card VARCHAR(50) NOT NULL DEFAULT 'General',
+    insurance_scheme VARCHAR(100) DEFAULT NULL,
     PRIMARY KEY (patient_id)
 );
 
